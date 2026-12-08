@@ -4,13 +4,13 @@
 
 # Inhalt und Look der Webseite
 site:
-  title: "Go Go UDF!"
+  title: "Go Go IT.NRW!"
   subtitle: "Diese Seite wurde gerade per Git-Commit ausgerollt."
   emoji: "🚀"
-  accentColor: "#ef4444"   # Ideen: "#ef4444" rot, "#22c55e" grün, "#f59e0b" orange, "#06b6d4" türkis
+  accentColor: "#f59e0b"   # Ideen: "#ef4444" rot, "#22c55e" grün, "#f59e0b" orange, "#06b6d4" türkis
 
 # Anzahl der Pods (Demo: 1 -> 5 hochskalieren)
-replicaCount: 5
+replicaCount: 2
 
 # Version des Webservers (Demo: Update auf "1.29-alpine")
 image:
